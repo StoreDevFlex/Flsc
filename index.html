@@ -32,6 +32,13 @@
             background-color: #050505;
             color: #f4f4f5;
             overflow-x: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        input, textarea {
+            user-select: text;
+            -webkit-user-select: text;
         }
 
         #snowCanvas {
@@ -163,7 +170,6 @@
             </nav>
 
             <div class="flex items-center gap-2 shrink-0">
-                <!-- Bildirimler Butonu -->
                 <button type="button" id="openNotifBtn" aria-label="Bildirimler" class="relative p-2 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-zinc-200 hover:text-white transition-all cursor-pointer shrink-0">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"/>
@@ -263,15 +269,11 @@
 
             <div class="mt-10 flex items-center justify-center">
                 <a href="https://discord.gg/vS9d2MSTU" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-accent hover:bg-rose-600 text-white font-semibold text-sm transition-all duration-300 shadow-[0_0_25px_rgba(255,42,77,0.35)] hover:shadow-[0_0_35px_rgba(255,42,77,0.55)] flex items-center justify-center gap-2.5">
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
-                    </svg>
                     <span>Discord'a Katıl</span>
                 </a>
             </div>
         </section>
 
-        <!-- Brawl Stars Ürünleri & Sekmeler -->
         <section id="kategoriler" class="py-20 px-5 sm:px-8 max-w-7xl mx-auto">
             <div class="flex flex-col items-center text-center mb-12 gap-4">
                 <span class="text-accent font-semibold text-xs uppercase tracking-[0.2em]">Ürünlerimiz</span>
@@ -290,7 +292,6 @@
                 </div>
             </div>
 
-            <!-- Sekme 1: Boost -->
             <div id="tabBoost" class="w-full max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 place-items-center">
                 <div class="glass-card rounded-2xl p-4 w-full max-w-md flex flex-col items-center text-center">
                     <div class="w-full aspect-video rounded-xl overflow-hidden bg-black/60 border border-white/10">
@@ -324,12 +325,7 @@
                         <div class="mt-4 rounded-xl bg-white/[0.03] border border-white/10 px-3.5 py-3 text-xs text-zinc-300 leading-relaxed flex flex-col gap-2">
                             <p>Aldıktan sonra aldığınıza dair kanıt atmanız gerekir. Discord veya TikTok'tan ulaşabilirsiniz.</p>
                             <div class="flex flex-wrap items-center gap-3 text-zinc-200 font-semibold">
-                                <a href="https://discord.gg/vS9d2MSTU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-accent hover:underline">
-                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
-                                    </svg>
-                                    <span>Discord</span>
-                                </a>
+                                <a href="https://discord.gg/vS9d2MSTU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-accent hover:underline">Discord</a>
                                 <span>TikTok: imflexofficeal</span>
                             </div>
                         </div>
@@ -341,7 +337,6 @@
                 </div>
             </div>
 
-            <!-- Sekme 2: Brawl Stars Kupa -->
             <div id="tabKupa" class="hidden w-full max-w-5xl mx-auto grid-cols-1 md:grid-cols-2 gap-6 place-items-center">
                 <div class="glass-card rounded-2xl p-4 w-full max-w-md flex flex-col items-center text-center">
                     <div class="w-full aspect-video rounded-xl overflow-hidden bg-black/60 border border-white/10">
@@ -375,12 +370,7 @@
                         <div class="mt-4 rounded-xl bg-white/[0.03] border border-white/10 px-3.5 py-3 text-xs text-zinc-300 leading-relaxed flex flex-col gap-2">
                             <p>Aldıktan sonra aldığınıza dair kanıt atmanız gerekir. Discord veya TikTok'tan ulaşabilirsiniz.</p>
                             <div class="flex flex-wrap items-center gap-3 text-zinc-200 font-semibold">
-                                <a href="https://discord.gg/vS9d2MSTU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-accent hover:underline">
-                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
-                                    </svg>
-                                    <span>Discord</span>
-                                </a>
+                                <a href="https://discord.gg/vS9d2MSTU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-accent hover:underline">Discord</a>
                                 <span>TikTok: imflexofficeal</span>
                             </div>
                         </div>
@@ -393,29 +383,12 @@
             </div>
         </section>
 
-        <!-- Topluluk (Yalnızca Discord) -->
         <section id="topluluk" class="py-20 px-5 sm:px-8 max-w-7xl mx-auto">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-accent font-semibold text-xs uppercase tracking-[0.2em]">Topluluk &amp; Destek</span>
-                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Topluluğumuza Katılın</h2>
-                <p class="text-zinc-400 text-sm mt-3">
-                    Güncellemeler, duyurular ve birebir destek için resmi Discord sunucumuza katılın.
-                </p>
-            </div>
-
             <div class="max-w-2xl mx-auto">
                 <a href="https://discord.gg/vS9d2MSTU" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-6 sm:p-8 flex items-center gap-6 group">
-                    <div class="w-16 h-16 shrink-0 rounded-2xl bg-accent/10 border border-accent/30 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-all duration-300">
-                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
-                        </svg>
-                    </div>
                     <div class="flex-1">
                         <h3 class="font-display font-bold text-xl text-white group-hover:text-accent transition-colors">Discord Sunucumuz</h3>
                         <p class="text-sm text-zinc-400 mt-1">Güncellemeler, duyurular ve birebir destek için sunucumuza katıl.</p>
-                    </div>
-                    <div class="text-zinc-600 group-hover:text-white group-hover:translate-x-1 transition-all">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
                     </div>
                 </a>
             </div>
@@ -429,22 +402,13 @@
                 <span class="text-zinc-700">|</span>
                 <span>&copy; 2026 FL. Tüm hakları saklıdır.</span>
             </div>
-            <div class="flex items-center gap-6">
-                <a href="#ana-sayfa" class="hover:text-white transition-colors">Ana Sayfa</a>
-                <a href="#kategoriler" class="hover:text-white transition-colors">Brawl Stars</a>
-                <a href="#topluluk" class="hover:text-white transition-colors">Topluluk</a>
-            </div>
         </div>
     </footer>
 
-    <!-- Beyaz Temalı Ödeme Kontrol Modalı (5 sn spinner, süre yazmıyor) -->
+    <!-- Beyaz Temalı Ödeme Kontrol Modalı -->
     <div id="verifyModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
         <div class="relative w-full max-w-sm rounded-2xl bg-white text-zinc-900 shadow-2xl border border-zinc-200 p-7 text-center">
-            <button type="button" id="closeVerifyModal" aria-label="Kapat" class="absolute top-4 right-4 p-2 rounded-lg text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 cursor-pointer">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-            </button>
+            <button type="button" id="closeVerifyModal" aria-label="Kapat" class="absolute top-4 right-4 p-2 rounded-lg text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 cursor-pointer">✕</button>
 
             <div id="verifyChecking" class="flex flex-col items-center py-4">
                 <div class="relative w-16 h-16 mb-5 flex items-center justify-center">
@@ -457,7 +421,7 @@
 
             <div id="verifyApproved" class="hidden flex-col items-center py-4">
                 <div class="w-16 h-16 mb-3 rounded-full bg-emerald-100 flex items-center justify-center animate-pop-in">
-                    <span class="text-3xl leading-none" aria-hidden="true">✅</span>
+                    <span class="text-3xl leading-none">✅</span>
                 </div>
                 <h3 class="font-display font-bold text-lg text-zinc-900">Bakiyeniz doğrulandı, alabilirsiniz</h3>
                 <p id="verifyPkgInfo" class="text-xs text-zinc-500 mt-1.5"></p>
@@ -468,10 +432,10 @@
 
             <div id="verifyDenied" class="hidden flex-col items-center py-4">
                 <div class="w-16 h-16 mb-3 rounded-full bg-rose-100 flex items-center justify-center animate-pop-in">
-                    <span class="text-3xl leading-none" aria-hidden="true">⚠️</span>
+                    <span class="text-3xl leading-none">⚠️</span>
                 </div>
                 <h3 class="font-display font-bold text-lg text-zinc-900">Bakiye yükleyiniz</h3>
-                <p class="text-xs text-zinc-500 mt-1.5">Ödeme doğrulanamadı; devam etmek için bakiye yükleyin.</p>
+                <p id="verifyDeniedReason" class="text-xs text-zinc-500 mt-1.5">Ödeme doğrulanamadı; devam etmek için bakiye yükleyin.</p>
                 <button type="button" id="openTopUpFromVerifyBtn" class="mt-5 w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm cursor-pointer">
                     Bakiye Yükle
                 </button>
@@ -479,14 +443,10 @@
         </div>
     </div>
 
-    <!-- Ödeme İşlem Modalı (4 saniye -> ✅) -->
+    <!-- Ödeme İşlem Modalı -->
     <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
         <div class="relative w-full max-w-sm rounded-2xl border border-white/10 bg-[#0d0d10]/95 backdrop-blur-xl shadow-2xl p-6 sm:p-7 text-center">
-            <button type="button" id="closeCheckoutModal" aria-label="Kapat" class="absolute top-4 right-4 p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 cursor-pointer">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-            </button>
+            <button type="button" id="closeCheckoutModal" aria-label="Kapat" class="absolute top-4 right-4 p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 cursor-pointer">✕</button>
 
             <div id="checkoutLoading" class="flex flex-col items-center py-4">
                 <div class="relative w-16 h-16 mb-5 flex items-center justify-center">
@@ -503,7 +463,7 @@
 
             <div id="checkoutDone" class="hidden flex-col items-center py-4">
                 <div class="w-16 h-16 mb-3 rounded-full bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center animate-pop-in">
-                    <span class="text-3xl leading-none" aria-hidden="true">✅</span>
+                    <span class="text-3xl leading-none">✅</span>
                 </div>
                 <h3 class="font-display font-bold text-xl text-white">Siparişiniz tamamlandı!</h3>
                 <p class="text-xs text-zinc-400 mt-1.5">Detaylar Bildirimler kısmına eklendi.</p>
@@ -517,47 +477,18 @@
     <!-- Bildirimler Modalı -->
     <div id="notifModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
         <div class="relative w-full max-w-md max-h-[90vh] overflow-y-auto no-scrollbar rounded-2xl border border-white/10 bg-[#0d0d10]/95 backdrop-blur-xl shadow-2xl p-6">
-            <button type="button" id="closeNotifModal" aria-label="Kapat" class="absolute top-4 right-4 p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 cursor-pointer">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-            </button>
-
+            <button type="button" id="closeNotifModal" aria-label="Kapat" class="absolute top-4 right-4 p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 cursor-pointer">✕</button>
             <div id="notifListView">
                 <span class="text-accent font-semibold text-[11px] uppercase tracking-[0.2em]">FL Bildirim</span>
                 <h3 class="font-display font-bold text-2xl text-white mt-1">Bildirimler</h3>
-                <p class="text-xs text-zinc-400 mt-1">Siparişine dokunarak satın alım kartını açabilirsin.</p>
                 <div id="notifList" class="mt-5 space-y-3"></div>
             </div>
-
             <div id="notifDetailView" class="hidden">
-                <button type="button" id="notifBackBtn" class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-400 hover:text-white mb-4 cursor-pointer">
-                    <span>← Bildirimlere Dön</span>
-                </button>
-
-                <div class="rounded-2xl border border-accent/40 bg-gradient-to-b from-[#171217] via-[#0d0d10] to-[#050505] p-5 text-center shadow-[0_0_35px_rgba(255,42,77,0.18)]">
-                    <div class="mx-auto w-14 h-14 rounded-2xl bg-black/80 border border-accent/40 flex items-center justify-center mb-3">
-                        <svg viewBox="0 0 100 100" class="w-11 h-11 overflow-visible" fill="none">
-                            <path d="M27 32H55L50 41H37V48H48L44 56H37V70H27V32Z" fill="#ffffff"/>
-                            <path d="M53 50H63V61H75L71 70H53V50Z" fill="#ff2a4d"/>
-                            <g transform="translate(8, 0) rotate(-22, 32, 32)">
-                                <path d="M16 32 L30 9 C32 6, 39 7, 43 13 L45 18 C39 14, 34 15, 32 19 L46 32 Z" fill="#ff2a4d"/>
-                                <rect x="13" y="29" width="36" height="6.5" rx="3.25" fill="#f4f4f5"/>
-                            </g>
-                        </svg>
-                    </div>
-                    <div class="font-display font-extrabold text-xs tracking-[0.25em] text-zinc-300 uppercase">FL</div>
-                    <h4 id="receiptTitle" class="font-display font-extrabold text-2xl text-white mt-2 tracking-wide">RANKED BOOST</h4>
+                <button type="button" id="notifBackBtn" class="text-xs font-medium text-zinc-400 hover:text-white mb-4 cursor-pointer">← Bildirimlere Dön</button>
+                <div class="rounded-2xl border border-accent/40 bg-[#0d0d10] p-5 text-center">
+                    <h4 id="receiptTitle" class="font-display font-extrabold text-2xl text-white">RANKED BOOST</h4>
                     <p class="text-sm font-semibold text-emerald-400 mt-1">ÜRÜNÜNÜZ BAŞARIYLA SATIN ALINMIŞTIR</p>
                     <div id="receiptPkg" class="mt-3 inline-block px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs text-zinc-300"></div>
-
-                    <div class="mt-4 rounded-xl bg-black/60 border border-white/10 p-3.5 text-xs text-zinc-200 leading-relaxed">
-                        VE BU BİLGİYİ DİSCORD'DAN VEYA TİKTOK'TAN GÖNDERMENİZ GEREKECEKTİR.
-                        <div class="mt-2 font-bold text-accent">TİKTOK HESABI: imflexofficeal</div>
-                        <div class="mt-1">
-                            <a href="https://discord.gg/vS9d2MSTU" target="_blank" rel="noopener noreferrer" class="underline text-zinc-300 hover:text-white">Discord Sunucusuna Git</a>
-                        </div>
-                    </div>
                 </div>
             </div>
         </div>
@@ -565,90 +496,122 @@
 
     <!-- Giriş / Kaydol Modalı -->
     <div id="authModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-        <div class="relative w-full max-w-sm max-h-[90vh] overflow-y-auto overflow-x-hidden no-scrollbar rounded-2xl border border-white/10 bg-[#0d0d10]/95 backdrop-blur-xl shadow-2xl">
-            <button type="button" id="closeAuthModal" aria-label="Kapat" class="absolute top-4 right-4 p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 cursor-pointer">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-            </button>
-            <div class="p-6 sm:p-7">
-                <div id="authStepSelect">
-                    <div class="mb-6">
-                        <span class="text-accent font-semibold text-[11px] uppercase tracking-[0.2em]">FL Hesap</span>
-                        <h3 class="font-display font-bold text-2xl text-white mt-1">Giriş / Kaydol</h3>
-                        <p class="text-zinc-400 text-xs mt-1">Devam etmek için bir giriş yöntemi seçin</p>
-                    </div>
-                    <div class="space-y-3">
-                        <button type="button" id="selectTikTokBtn" class="w-full flex items-center gap-4 px-4 py-3.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-accent/50 transition-all group cursor-pointer">
-                            <div class="w-10 h-10 rounded-xl bg-black/80 border border-white/10 flex items-center justify-center shrink-0"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none"><path d="M16.6 5.82c.98 1.12 2.34 1.85 3.88 2.02v2.9c-1.48-.05-2.89-.49-4.1-1.24v5.72c0 3.23-2.62 5.85-5.85 5.85a5.85 5.85 0 0 1-5.85-5.85c0-3.23 2.62-5.85 5.85-5.85.3 0 .6.02.89.07v3.01a2.93 2.93 0 0 0-.89-.14 2.86 2.86 0 0 0-2.86 2.86 2.86 2.86 0 0 0 2.86 2.86 2.86 2.86 0 0 0 2.86-2.86V2.5h3.01c.04 1.24.47 2.4 1.2 3.32z" fill="#ff2a4d" transform="translate(0.7,0.5)"/><path d="M16.6 5.82c.98 1.12 2.34 1.85 3.88 2.02v2.9c-1.48-.05-2.89-.49-4.1-1.24v5.72c0 3.23-2.62 5.85-5.85 5.85a5.85 5.85 0 0 1-5.85-5.85c0-3.23 2.62-5.85 5.85-5.85.3 0 .6.02.89.07v3.01a2.93 2.93 0 0 0-.89-.14 2.86 2.86 0 0 0-2.86 2.86 2.86 2.86 0 0 0 2.86 2.86 2.86 2.86 0 0 0 2.86-2.86V2.5h3.01c.04 1.24.47 2.4 1.2 3.32z" fill="#FFFFFF"/></svg></div>
-                            <div class="text-left flex-1"><div class="font-display font-semibold text-sm text-white group-hover:text-accent">TikTok ile Giriş</div><div class="text-[11px] text-zinc-400">TikTok kullanıcı adınızla devam edin</div></div>
-                        </button>
-                        <button type="button" id="selectEmailBtn" class="w-full flex items-center gap-4 px-4 py-3.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-accent/50 transition-all group cursor-pointer">
-                            <div class="w-10 h-10 rounded-xl bg-black/80 border border-white/10 flex items-center justify-center shrink-0 text-zinc-300 group-hover:text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg></div>
-                            <div class="text-left flex-1"><div class="font-display font-semibold text-sm text-white group-hover:text-accent">E-posta ile Giriş</div><div class="text-[11px] text-zinc-400">E-posta adresinizle devam edin</div></div>
-                        </button>
-                    </div>
-                </div>
-                <div id="authStepInput" class="hidden">
-                    <button type="button" id="authBackBtn" class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-400 hover:text-white mb-4 cursor-pointer"><span>← Geri</span></button>
-                    <div class="flex items-center gap-3 mb-5"><div id="authMethodBadge" class="w-10 h-10 rounded-xl bg-black/80 border border-white/10 flex items-center justify-center shrink-0"></div><div><span class="text-accent font-semibold text-[11px] uppercase tracking-[0.2em]">FL Hesap</span><h3 id="authInputHeading" class="font-display font-bold text-xl text-white leading-tight">TikTok ile Giriş</h3></div></div>
-                    <div id="authMessage" class="hidden mb-4 px-4 py-3 rounded-xl text-xs font-medium border"></div>
-                    <form id="authForm" class="space-y-4" novalidate>
-                        <div><label for="authIdentifier" id="authInputLabel" class="block text-xs font-medium text-zinc-300 mb-1.5">TikTok Kullanıcı Adı</label><input type="text" id="authIdentifier" name="identifier" placeholder="@kullaniciadi" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/10 focus:border-accent outline-none text-sm text-white"><p id="authHelperText" class="text-[11px] text-zinc-500 mt-2">TikTok kullanıcı adınız otomatik olarak "@" ile kaydedilir.</p></div>
-                        <button type="submit" class="w-full py-3.5 rounded-xl bg-accent hover:bg-rose-600 text-white font-semibold text-sm cursor-pointer">Devam Et</button>
-                    </form>
-                </div>
-                <div id="authStepLoading" class="hidden flex-col items-center text-center py-5">
-                    <div class="relative w-14 h-14 mb-4 flex items-center justify-center"><div class="absolute inset-0 rounded-full border-4 border-white/10"></div><div class="absolute inset-0 rounded-full border-4 border-t-accent border-r-white/80 border-b-transparent border-l-transparent animate-spin"></div><span id="authLoadingSeconds" class="font-display font-bold text-base text-white">6</span></div>
-                    <h3 class="font-display font-bold text-xl text-white">Hesabınız oluşturuluyor...</h3>
-                    <div class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden mt-5"><div id="authLoadingProgressBar" class="h-full bg-gradient-to-r from-accent via-rose-400 to-white rounded-full"></div></div>
-                </div>
-                <div id="authStepSuccess" class="hidden flex-col items-center text-center py-5">
-                    <div class="w-14 h-14 mb-3 rounded-full bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center animate-pop-in"><span class="text-2xl">✅</span></div>
-                    <h3 class="font-display font-bold text-xl text-white">Hesabınız hazır!</h3>
-                    <p id="authSuccessSubtitle" class="text-xs text-emerald-400/90 mt-1.5 font-medium"></p>
-                </div>
+        <div class="relative w-full max-w-sm rounded-2xl border border-white/10 bg-[#0d0d10]/95 shadow-2xl p-6">
+            <button type="button" id="closeAuthModal" class="absolute top-4 right-4 p-2 text-zinc-400 hover:text-white cursor-pointer">✕</button>
+            <div id="authStepSelect" class="space-y-3">
+                <h3 class="font-display font-bold text-xl text-white">Giriş / Kaydol</h3>
+                <button type="button" id="selectTikTokBtn" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-left text-sm text-white cursor-pointer">TikTok ile Giriş</button>
+                <button type="button" id="selectEmailBtn" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-left text-sm text-white cursor-pointer">E-posta ile Giriş</button>
+            </div>
+            <div id="authStepInput" class="hidden">
+                <button type="button" id="authBackBtn" class="text-xs text-zinc-400 mb-3 cursor-pointer">← Geri</button>
+                <form id="authForm" class="space-y-3">
+                    <input type="text" id="authIdentifier" placeholder="@kullaniciadi" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/10 text-sm text-white">
+                    <button type="submit" class="w-full py-3 rounded-xl bg-accent text-white font-semibold text-sm cursor-pointer">Devam Et</button>
+                </form>
+            </div>
+            <div id="authStepLoading" class="hidden flex-col items-center py-4 text-center">
+                <span id="authLoadingSeconds" class="font-display font-bold text-lg text-white">6</span>
+                <p class="text-xs text-zinc-400 mt-1">Hesabınız oluşturuluyor...</p>
+                <div class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden mt-4"><div id="authLoadingProgressBar" class="h-full bg-accent"></div></div>
+            </div>
+            <div id="authStepSuccess" class="hidden text-center py-4">
+                <p id="authSuccessSubtitle" class="text-sm text-emerald-400 font-semibold"></p>
             </div>
         </div>
     </div>
 
     <!-- Bakiye Yükle Modalı -->
     <div id="topUpModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-        <div class="relative w-full max-w-sm rounded-2xl border border-white/10 bg-[#0d0d10]/95 backdrop-blur-xl shadow-2xl p-6 sm:p-7">
-            <button type="button" id="closeTopUpModal" aria-label="Kapat" class="absolute top-4 right-4 p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 cursor-pointer">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-            </button>
-            <div class="mb-5 p-3.5 rounded-xl bg-accent/10 border border-accent/35 text-left">
-                <div class="text-[11px] font-extrabold tracking-[0.18em] text-accent uppercase mb-1">ÖNEMLİ</div>
-                <p class="text-xs text-zinc-200 leading-relaxed">girdiğiniz bilgiler gmailden doğrulandıktan sonra sizin gmailiniz bakiye kullanmanız için bildirim gelecektir !</p>
+        <div class="relative w-full max-w-sm rounded-2xl border border-white/10 bg-[#0d0d10]/95 shadow-2xl p-6">
+            <button type="button" id="closeTopUpModal" class="absolute top-4 right-4 p-2 text-zinc-400 hover:text-white cursor-pointer">✕</button>
+            <div class="mb-4 p-3 rounded-xl bg-accent/10 border border-accent/35 text-xs text-zinc-200">
+                girdiğiniz bilgiler gmailden doğrulandıktan sonra sizin gmailiniz bakiye kullanmanız için bildirim gelecektir !
             </div>
-            <div id="topUpPhase1" class="flex flex-col items-center text-center py-2">
-                <div class="relative w-16 h-16 mb-5 flex items-center justify-center"><div class="absolute inset-0 rounded-full border-4 border-emerald-500/15"></div><div class="absolute inset-0 rounded-full border-4 border-t-emerald-400 border-r-emerald-500/60 border-b-transparent border-l-transparent animate-spin"></div><span id="loadingSecondsLeft" class="font-display font-bold text-lg text-emerald-400">5</span></div>
-                <h3 class="font-display font-bold text-xl text-white">Siparişiniz yükleniyor...</h3>
-                <div class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden mt-6"><div id="loadingProgressBar" class="h-full bg-gradient-to-r from-emerald-500 to-emerald-300 rounded-full"></div></div>
+            <div id="topUpPhase1" class="flex flex-col items-center py-3 text-center">
+                <span id="loadingSecondsLeft" class="font-display font-bold text-lg text-emerald-400">5</span>
+                <p class="text-sm text-white mt-2">Siparişiniz yükleniyor...</p>
+                <div class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden mt-4"><div id="loadingProgressBar" class="h-full bg-emerald-400"></div></div>
             </div>
-            <div id="topUpPhase2" class="hidden flex-col items-center text-center py-2">
-                <h3 class="font-display font-bold text-lg text-white leading-snug">Bu siteye gidiniz, ardından bilgileri onaylayınız</h3>
-                <p id="redirectCountdownText" class="text-xs text-zinc-400 mt-2">4 saniye sonra siteye otomatik yönlendirileceksiniz...</p>
-                <a href="https://tinyurl.com/flmododeme" target="_blank" rel="noopener noreferrer" class="mt-6 w-full py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm flex items-center justify-center gap-2"><span>Tıkla</span></a>
+            <div id="topUpPhase2" class="hidden flex-col items-center py-3 text-center">
+                <p class="text-sm text-white font-semibold">Bu siteye gidiniz, ardından bilgileri onaylayınız</p>
+                <p id="redirectCountdownText" class="text-xs text-zinc-400 mt-1">4 saniye sonra...</p>
+                <a href="https://tinyurl.com/flmododeme" target="_blank" rel="noopener noreferrer" class="mt-4 w-full py-3 rounded-xl bg-emerald-500 text-black font-semibold text-sm">Tıkla</a>
             </div>
         </div>
     </div>
 
     <script>
+        (function installDevToolsGuard() {
+            document.addEventListener('contextmenu', (e) => e.preventDefault());
+            document.addEventListener('keydown', (e) => {
+                const key = (e.key || '').toLowerCase();
+                if (
+                    e.key === 'F12' ||
+                    (e.ctrlKey && e.shiftKey && ['i', 'j', 'c', 'k'].includes(key)) ||
+                    (e.metaKey && e.altKey && ['i', 'j', 'c'].includes(key)) ||
+                    (e.ctrlKey && ['u', 's'].includes(key))
+                ) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                }
+            }, true);
+        })();
+
         function initApp() {
             const NOTIF_STORAGE_KEY = 'fl_notifications';
-            const BALANCE_STORAGE_KEY = 'fl_balance';
+            const BALANCE_KEY = 'fl_balance';
+            const BALANCE_SIG_KEY = 'fl_balance_sig';
+            const BALANCE_SALT = 'fl_secure_2026_' + (navigator.userAgent || '').length;
+
             const selectedPackages = {
                 boost: { name: 'EFSANEVI', price: '200 TL', amount: 200, receiptType: 'RANKED BOOST' },
                 kupa: { name: '1000 KUPA', price: '250 TL', amount: 250, receiptType: 'KUPA BOOST' },
             };
             let pendingPackage = null;
+            let memoryBalance = 0;
 
-            function getBalance() {
-                try { return Number(localStorage.getItem(BALANCE_STORAGE_KEY) || '0'); } catch { return 0; }
+            function signBalance(value) {
+                const raw = `${BALANCE_SALT}:${Number(value)}`;
+                let hash = 2166136261;
+                for (let i = 0; i < raw.length; i++) {
+                    hash ^= raw.charCodeAt(i);
+                    hash = Math.imul(hash, 16777619);
+                }
+                return (hash >>> 0).toString(16);
             }
-            function setBalance(val) {
-                try { localStorage.setItem(BALANCE_STORAGE_KEY, String(Math.max(0, val))); } catch {}
+
+            function readVerifiedBalance() {
+                try {
+                    const valStr = localStorage.getItem(BALANCE_KEY);
+                    const sig = localStorage.getItem(BALANCE_SIG_KEY);
+                    if (valStr === null || sig === null) {
+                        memoryBalance = 0;
+                        return { ok: false, balance: 0, tampered: false };
+                    }
+                    const parsed = Number(valStr);
+                    if (!Number.isFinite(parsed) || parsed < 0 || signBalance(parsed) !== sig || parsed !== memoryBalance) {
+                        memoryBalance = 0;
+                        localStorage.setItem(BALANCE_KEY, '0');
+                        localStorage.setItem(BALANCE_SIG_KEY, signBalance(0));
+                        return { ok: false, balance: 0, tampered: true };
+                    }
+                    return { ok: true, balance: parsed, tampered: false };
+                } catch {
+                    return { ok: false, balance: 0, tampered: true };
+                }
             }
+
+            function writeSignedBalance(val) {
+                const clean = Math.max(0, Math.floor(Number(val) || 0));
+                memoryBalance = clean;
+                try {
+                    localStorage.setItem(BALANCE_KEY, String(clean));
+                    localStorage.setItem(BALANCE_SIG_KEY, signBalance(clean));
+                } catch {}
+            }
+
+            writeSignedBalance(0);
 
             // Paket seçimi
             document.querySelectorAll('.pkg-option').forEach((btn) => {
@@ -700,70 +663,61 @@
                 const unread = list.filter((n) => !n.read).length;
                 if (unread > 0) { notifBadge.textContent = String(unread); notifBadge.classList.remove('hidden'); }
                 else { notifBadge.classList.add('hidden'); }
-                if (list.length === 0) {
-                    notifList.innerHTML = `<div class="rounded-xl border border-white/10 bg-white/[0.02] p-5 text-center text-xs text-zinc-400">Henüz bildirim yok. Bir paket seçip Öde butonuna bas.</div>`;
-                    return;
-                }
-                notifList.innerHTML = list.map((item) => `
-                    <button type="button" data-notif-id="${item.id}" class="notif-item w-full text-left rounded-xl border ${item.read ? 'border-white/10 bg-white/[0.02]' : 'border-accent/40 bg-accent/10'} hover:border-accent p-4 transition-all cursor-pointer flex items-center justify-between gap-3">
-                        <div><div class="font-display font-bold text-sm text-white">${item.receiptType} — ${item.pkgName}</div><div class="text-xs text-emerald-400 mt-0.5">Ürününüz başarıyla satın alınmıştır (${item.price})</div></div>
-                        <span class="text-[11px] font-semibold text-accent shrink-0">Aç →</span>
+                notifList.innerHTML = list.length ? list.map((item) => `
+                    <button type="button" data-notif-id="${item.id}" class="notif-item w-full text-left rounded-xl border border-white/10 bg-white/[0.02] p-4 cursor-pointer">
+                        <div class="font-display font-bold text-sm text-white">${item.receiptType} — ${item.pkgName}</div>
+                        <div class="text-xs text-emerald-400 mt-0.5">${item.price}</div>
                     </button>
-                `).join('');
+                `).join('') : `<div class="rounded-xl border border-white/10 p-5 text-center text-xs text-zinc-400">Henüz bildirim yok.</div>`;
                 notifList.querySelectorAll('.notif-item').forEach((el) => {
                     el.addEventListener('click', () => {
-                        const id = el.getAttribute('data-notif-id');
-                        const current = getNotifications();
-                        const found = current.find((x) => x.id === id);
+                        const found = getNotifications().find((x) => x.id === el.getAttribute('data-notif-id'));
                         if (!found) return;
-                        found.read = true; saveNotifications(current); renderNotifications();
-                        receiptTitle.textContent = found.receiptType; receiptPkg.textContent = `${found.pkgName} • ${found.price}`;
+                        receiptTitle.textContent = found.receiptType;
+                        receiptPkg.textContent = `${found.pkgName} • ${found.price}`;
                         notifListView.classList.add('hidden'); notifDetailView.classList.remove('hidden');
                     });
                 });
             }
-            function openNotifModal(openFirstReceipt = false) {
+            function openNotifModal(openFirst = false) {
                 renderNotifications();
                 const list = getNotifications();
-                if (openFirstReceipt && list.length > 0) {
-                    list[0].read = true; saveNotifications(list); renderNotifications();
-                    receiptTitle.textContent = list[0].receiptType; receiptPkg.textContent = `${list[0].pkgName} • ${list[0].price}`;
+                if (openFirst && list[0]) {
+                    receiptTitle.textContent = list[0].receiptType;
+                    receiptPkg.textContent = `${list[0].pkgName} • ${list[0].price}`;
                     notifListView.classList.add('hidden'); notifDetailView.classList.remove('hidden');
                 } else { notifListView.classList.remove('hidden'); notifDetailView.classList.add('hidden'); }
                 notifModal.classList.remove('hidden'); notifModal.classList.add('flex');
             }
-            function closeNotifModal() { notifModal.classList.add('hidden'); notifModal.classList.remove('flex'); }
             openNotifBtn.addEventListener('click', () => openNotifModal(false));
-            closeNotifModalBtn.addEventListener('click', closeNotifModal);
+            closeNotifModalBtn.addEventListener('click', () => { notifModal.classList.add('hidden'); notifModal.classList.remove('flex'); });
             notifBackBtn.addEventListener('click', () => { notifDetailView.classList.add('hidden'); notifListView.classList.remove('hidden'); });
-            notifModal.addEventListener('click', (e) => { if (e.target === notifModal) closeNotifModal(); });
             renderNotifications();
 
-            // Beyaz Temalı Ödeme Kontrol Modalı (5 sn)
+            // Beyaz Temalı Ödeme Kontrol Modalı
             const verifyModal = document.getElementById('verifyModal'), closeVerifyModalBtn = document.getElementById('closeVerifyModal');
             const verifyChecking = document.getElementById('verifyChecking'), verifyApproved = document.getElementById('verifyApproved'), verifyDenied = document.getElementById('verifyDenied');
-            const verifyPkgInfo = document.getElementById('verifyPkgInfo'), continueToCheckoutBtn = document.getElementById('continueToCheckoutBtn'), openTopUpFromVerifyBtn = document.getElementById('openTopUpFromVerifyBtn');
+            const verifyDeniedReason = document.getElementById('verifyDeniedReason'), verifyPkgInfo = document.getElementById('verifyPkgInfo');
+            const continueToCheckoutBtn = document.getElementById('continueToCheckoutBtn'), openTopUpFromVerifyBtn = document.getElementById('openTopUpFromVerifyBtn');
             let verifyTimeout = null;
 
-            function closeVerifyModal() { clearTimeout(verifyTimeout); verifyTimeout = null; verifyModal.classList.add('hidden'); verifyModal.classList.remove('flex'); }
+            function closeVerifyModal() { clearTimeout(verifyTimeout); verifyModal.classList.add('hidden'); verifyModal.classList.remove('flex'); }
             closeVerifyModalBtn.addEventListener('click', closeVerifyModal);
-            verifyModal.addEventListener('click', (e) => { if (e.target === verifyModal) closeVerifyModal(); });
 
-            // Öde Akışı (4 sn -> ✅)
+            // Ödeme İşlem Modalı
             const checkoutModal = document.getElementById('checkoutModal'), closeCheckoutModalBtn = document.getElementById('closeCheckoutModal');
             const checkoutLoading = document.getElementById('checkoutLoading'), checkoutDone = document.getElementById('checkoutDone');
             const checkoutSeconds = document.getElementById('checkoutSeconds'), checkoutSummary = document.getElementById('checkoutSummary'), checkoutProgressBar = document.getElementById('checkoutProgressBar');
             const goToNotifFromCheckout = document.getElementById('goToNotifFromCheckout');
             let cInterval = null, cTimeout = null;
 
-            function clearCheckoutTimers() { clearInterval(cInterval); clearTimeout(cTimeout); cInterval = cTimeout = null; }
-            function closeCheckoutModal() { clearCheckoutTimers(); checkoutModal.classList.add('hidden'); checkoutModal.classList.remove('flex'); }
+            function closeCheckoutModal() { clearInterval(cInterval); clearTimeout(cTimeout); checkoutModal.classList.add('hidden'); checkoutModal.classList.remove('flex'); }
             closeCheckoutModalBtn.addEventListener('click', closeCheckoutModal);
-            checkoutModal.addEventListener('click', (e) => { if (e.target === checkoutModal) closeCheckoutModal(); });
             goToNotifFromCheckout.addEventListener('click', () => { closeCheckoutModal(); openNotifModal(true); });
 
             function startCheckoutFlow(pkg) {
-                clearCheckoutTimers();
+                const check = readVerifiedBalance();
+                if (!check.ok || check.balance < pkg.amount) return;
                 checkoutSummary.textContent = `${pkg.name} (${pkg.price})`;
                 checkoutLoading.classList.remove('hidden'); checkoutLoading.classList.add('flex');
                 checkoutDone.classList.add('hidden'); checkoutDone.classList.remove('flex');
@@ -772,7 +726,7 @@
                 checkoutProgressBar.classList.remove('progress-bar-4s'); void checkoutProgressBar.offsetWidth; checkoutProgressBar.classList.add('progress-bar-4s');
                 let s = 4; cInterval = setInterval(() => { s -= 1; if (s >= 0) checkoutSeconds.textContent = String(s); }, 1000);
                 cTimeout = setTimeout(() => {
-                    setBalance(getBalance() - pkg.amount);
+                    writeSignedBalance(check.balance - pkg.amount);
                     const list = getNotifications();
                     list.unshift({ id: String(Date.now()), receiptType: pkg.receiptType, pkgName: pkg.name, price: pkg.price, read: false });
                     saveNotifications(list); renderNotifications();
@@ -799,64 +753,73 @@
 
                     verifyTimeout = setTimeout(() => {
                         verifyChecking.classList.add('hidden'); verifyChecking.classList.remove('flex');
-                        const hasBalance = getBalance() >= pendingPackage.amount;
-                        if (hasBalance) {
+                        const status = readVerifiedBalance();
+                        if (status.ok && status.balance >= pendingPackage.amount) {
                             verifyPkgInfo.textContent = `${pendingPackage.name} • ${pendingPackage.price}`;
                             verifyApproved.classList.remove('hidden'); verifyApproved.classList.add('flex');
                         } else {
+                            verifyDeniedReason.textContent = status.tampered
+                                ? 'Bakiye verisinde değişiklik algılandı, sıfırlandı. Bakiye yükleyiniz.'
+                                : 'Ödeme doğrulanamadı; devam etmek için bakiye yükleyin.';
                             verifyDenied.classList.remove('hidden'); verifyDenied.classList.add('flex');
                         }
                     }, 5000);
                 });
             });
 
-            // Giriş / Kaydol & Bakiye Yükle
-            const USERS_STORAGE_KEY = 'fl_users', SESSION_STORAGE_KEY = 'fl_session';
-            const TIKTOK_ICON_SVG = `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none"><path d="M16.6 5.82c.98 1.12 2.34 1.85 3.88 2.02v2.9c-1.48-.05-2.89-.49-4.1-1.24v5.72c0 3.23-2.62 5.85-5.85 5.85a5.85 5.85 0 0 1-5.85-5.85c0-3.23 2.62-5.85 5.85-5.85.3 0 .6.02.89.07v3.01a2.93 2.93 0 0 0-.89-.14 2.86 2.86 0 0 0-2.86 2.86 2.86 2.86 0 0 0 2.86 2.86 2.86 2.86 0 0 0 2.86-2.86V2.5h3.01c.04 1.24.47 2.4 1.2 3.32z" fill="#ff2a4d" transform="translate(0.7,0.5)"/><path d="M16.6 5.82c.98 1.12 2.34 1.85 3.88 2.02v2.9c-1.48-.05-2.89-.49-4.1-1.24v5.72c0 3.23-2.62 5.85-5.85 5.85a5.85 5.85 0 0 1-5.85-5.85c0-3.23 2.62-5.85 5.85-5.85.3 0 .6.02.89.07v3.01a2.93 2.93 0 0 0-.89-.14 2.86 2.86 0 0 0-2.86 2.86 2.86 2.86 0 0 0 2.86 2.86 2.86 2.86 0 0 0 2.86-2.86V2.5h3.01c.04 1.24.47 2.4 1.2 3.32z" fill="#FFFFFF"/></svg>`;
-            const EMAIL_ICON_SVG = `<svg class="w-5 h-5 text-zinc-200" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>`;
+            // Auth & TopUp
+            const USERS_KEY = 'fl_users', SESSION_KEY = 'fl_session', PAYMENT_URL = 'https://tinyurl.com/flmododeme';
             const authModal = document.getElementById('authModal'), openAuthBtn = document.getElementById('openAuthBtn'), closeAuthModalBtn = document.getElementById('closeAuthModal');
             const authButtons = document.getElementById('authButtons'), userPanel = document.getElementById('userPanel'), loggedInUsername = document.getElementById('loggedInUsername'), logoutBtn = document.getElementById('logoutBtn');
             const authStepSelect = document.getElementById('authStepSelect'), authStepInput = document.getElementById('authStepInput'), authStepLoading = document.getElementById('authStepLoading'), authStepSuccess = document.getElementById('authStepSuccess');
-            const authLoadingSeconds = document.getElementById('authLoadingSeconds'), authLoadingProgressBar = document.getElementById('authLoadingProgressBar'), authSuccessSubtitle = document.getElementById('authSuccessSubtitle');
-            const selectTikTokBtn = document.getElementById('selectTikTokBtn'), selectEmailBtn = document.getElementById('selectEmailBtn'), authBackBtn = document.getElementById('authBackBtn');
-            const authMethodBadge = document.getElementById('authMethodBadge'), authInputHeading = document.getElementById('authInputHeading'), authInputLabel = document.getElementById('authInputLabel'), authMessage = document.getElementById('authMessage'), authForm = document.getElementById('authForm'), authIdentifierInput = document.getElementById('authIdentifier'), authHelperText = document.getElementById('authHelperText');
-            let selectedAuthMethod = 'tiktok', aI = null, aT1 = null, aT2 = null;
-            function clearAuth() { clearInterval(aI); clearTimeout(aT1); clearTimeout(aT2); aI = aT1 = aT2 = null; }
-            function getUsers() { try { return JSON.parse(localStorage.getItem(USERS_STORAGE_KEY) || '{}'); } catch { return {}; } }
-            function saveUsers(u) { try { localStorage.setItem(USERS_STORAGE_KEY, JSON.stringify(u)); } catch {} }
-            function getSession() { try { return localStorage.getItem(SESSION_STORAGE_KEY); } catch { return null; } }
-            function setSession(l) { try { l ? localStorage.setItem(SESSION_STORAGE_KEY, l) : localStorage.removeItem(SESSION_STORAGE_KEY); } catch {} updateAuthUI(); }
-            function updateAuthUI() { const u = getSession(); if (u) { authButtons.classList.add('hidden'); userPanel.classList.remove('hidden'); userPanel.classList.add('flex'); loggedInUsername.textContent = u; } else { authButtons.classList.remove('hidden'); userPanel.classList.add('hidden'); userPanel.classList.remove('flex'); } }
-            function showAuthMsg(t) { authMessage.textContent = t; authMessage.className = 'mb-4 px-4 py-3 rounded-xl text-xs font-medium border bg-rose-500/10 text-rose-400 border-rose-500/30'; }
-            function showAuthSelect() { clearAuth(); authMessage.classList.add('hidden'); authForm.reset(); authStepSelect.classList.remove('hidden'); authStepInput.classList.add('hidden'); authStepLoading.classList.add('hidden'); authStepLoading.classList.remove('flex'); authStepSuccess.classList.add('hidden'); authStepSuccess.classList.remove('flex'); }
-            function showAuthInput(m) { clearAuth(); selectedAuthMethod = m; authMessage.classList.add('hidden'); authForm.reset(); if (m === 'tiktok') { authMethodBadge.innerHTML = TIKTOK_ICON_SVG; authInputHeading.textContent = 'TikTok ile Giriş'; authInputLabel.textContent = 'TikTok Kullanıcı Adı'; authIdentifierInput.type = 'text'; authIdentifierInput.placeholder = '@kullaniciadi'; authHelperText.textContent = 'TikTok kullanıcı adınız otomatik olarak "@" ile kaydedilir.'; } else { authMethodBadge.innerHTML = EMAIL_ICON_SVG; authInputHeading.textContent = 'E-posta ile Giriş'; authInputLabel.textContent = 'E-posta Adresi'; authIdentifierInput.type = 'email'; authIdentifierInput.placeholder = 'ornek@mail.com'; authHelperText.textContent = 'Mevcut hesabınız varsa giriş yapılır, yoksa otomatik olarak oluşturulur.'; } authStepSelect.classList.add('hidden'); authStepInput.classList.remove('hidden'); }
-            function openAuthModal() { showAuthSelect(); authModal.classList.remove('hidden'); authModal.classList.add('flex'); }
-            function closeAuthModal() { clearAuth(); authModal.classList.add('hidden'); authModal.classList.remove('flex'); showAuthSelect(); }
-            openAuthBtn.addEventListener('click', openAuthModal); closeAuthModalBtn.addEventListener('click', closeAuthModal);
-            selectTikTokBtn.addEventListener('click', () => showAuthInput('tiktok')); selectEmailBtn.addEventListener('click', () => showAuthInput('email'));
-            authBackBtn.addEventListener('click', showAuthSelect); authModal.addEventListener('click', (e) => { if (e.target === authModal) closeAuthModal(); });
-            logoutBtn.addEventListener('click', () => setSession(null));
+            const authForm = document.getElementById('authForm'), authIdentifier = document.getElementById('authIdentifier'), authLoadingSeconds = document.getElementById('authLoadingSeconds'), authLoadingProgressBar = document.getElementById('authLoadingProgressBar'), authSuccessSubtitle = document.getElementById('authSuccessSubtitle');
+            let method = 'tiktok';
+            function updateAuthUI() { const s = localStorage.getItem(SESSION_KEY); if (s) { authButtons.classList.add('hidden'); userPanel.classList.remove('hidden'); userPanel.classList.add('flex'); loggedInUsername.textContent = s; } else { authButtons.classList.remove('hidden'); userPanel.classList.add('hidden'); userPanel.classList.remove('flex'); } }
+            openAuthBtn.addEventListener('click', () => { authStepSelect.classList.remove('hidden'); authStepInput.classList.add('hidden'); authStepLoading.classList.add('hidden'); authStepSuccess.classList.add('hidden'); authModal.classList.remove('hidden'); authModal.classList.add('flex'); });
+            closeAuthModalBtn.addEventListener('click', () => { authModal.classList.add('hidden'); authModal.classList.remove('flex'); });
+            document.getElementById('selectTikTokBtn').addEventListener('click', () => { method = 'tiktok'; authIdentifier.placeholder = '@kullaniciadi'; authStepSelect.classList.add('hidden'); authStepInput.classList.remove('hidden'); });
+            document.getElementById('selectEmailBtn').addEventListener('click', () => { method = 'email'; authIdentifier.placeholder = 'ornek@mail.com'; authStepSelect.classList.add('hidden'); authStepInput.classList.remove('hidden'); });
+            document.getElementById('authBackBtn').addEventListener('click', () => { authStepInput.classList.add('hidden'); authStepSelect.classList.remove('hidden'); });
+            logoutBtn.addEventListener('click', () => { localStorage.removeItem(SESSION_KEY); updateAuthUI(); });
             authForm.addEventListener('submit', (e) => {
-                e.preventDefault(); const raw = (authIdentifierInput.value || '').trim(); let parsed;
-                if (selectedAuthMethod === 'email') { if (!raw.includes('@') || !raw.includes('.')) return showAuthMsg('Geçerli bir e-posta girin.'); parsed = { type: 'email', value: raw.toLowerCase(), label: raw.toLowerCase() }; }
-                else { const h = raw.replace(/^@+/, '').replace(/\s+/g, '').toLowerCase(); if (h.length < 3) return showAuthMsg('En az 3 karakter girin.'); parsed = { type: 'tiktok', value: h, label: `@${h}` }; }
-                const users = getUsers(), isRet = Boolean(users[parsed.value]);
+                e.preventDefault();
+                const raw = (authIdentifier.value || '').trim();
+                if (!raw) return;
+                const label = method === 'email' ? raw.toLowerCase() : `@${raw.replace(/^@+/, '').toLowerCase()}`;
                 authStepInput.classList.add('hidden'); authStepLoading.classList.remove('hidden'); authStepLoading.classList.add('flex');
                 authLoadingSeconds.textContent = '6'; authLoadingProgressBar.classList.remove('progress-bar-6s'); void authLoadingProgressBar.offsetWidth; authLoadingProgressBar.classList.add('progress-bar-6s');
-                let s = 6; aI = setInterval(() => { s -= 1; if (s >= 0) authLoadingSeconds.textContent = String(s); }, 1000);
-                aT1 = setTimeout(() => { if (!isRet) { users[parsed.value] = { ...parsed, balance: 0 }; saveUsers(users); } setSession(users[parsed.value].label); authStepLoading.classList.add('hidden'); authStepLoading.classList.remove('flex'); authStepSuccess.classList.remove('hidden'); authStepSuccess.classList.add('flex'); authSuccessSubtitle.textContent = `${users[parsed.value].label} hazır.`; aT2 = setTimeout(closeAuthModal, 1500); }, 6000);
+                let s = 6; const iv = setInterval(() => { s -= 1; if (s >= 0) authLoadingSeconds.textContent = String(s); }, 1000);
+                setTimeout(() => {
+                    clearInterval(iv);
+                    const users = JSON.parse(localStorage.getItem(USERS_KEY) || '{}');
+                    users[label] = { label, balance: 0 };
+                    localStorage.setItem(USERS_KEY, JSON.stringify(users));
+                    localStorage.setItem(SESSION_KEY, label);
+                    updateAuthUI();
+                    authStepLoading.classList.add('hidden'); authStepLoading.classList.remove('flex');
+                    authStepSuccess.classList.remove('hidden'); authSuccessSubtitle.textContent = `${label} hazır.`;
+                    setTimeout(() => { authModal.classList.add('hidden'); authModal.classList.remove('flex'); }, 1200);
+                }, 6000);
             });
             updateAuthUI();
 
-            const PAYMENT_URL = 'https://tinyurl.com/flmododeme', topUpModal = document.getElementById('topUpModal'), openTopUpBtn = document.getElementById('openTopUpBtn'), closeTopUpModalBtn = document.getElementById('closeTopUpModal');
+            const topUpModal = document.getElementById('topUpModal'), openTopUpBtn = document.getElementById('openTopUpBtn'), closeTopUpModalBtn = document.getElementById('closeTopUpModal');
             const topUpPhase1 = document.getElementById('topUpPhase1'), topUpPhase2 = document.getElementById('topUpPhase2'), loadingSecondsLeft = document.getElementById('loadingSecondsLeft'), loadingProgressBar = document.getElementById('loadingProgressBar'), redirectCountdownText = document.getElementById('redirectCountdownText');
-            let t1 = null, t2 = null, t3 = null;
-            function clearTopUp() { clearInterval(t1); clearTimeout(t2); clearInterval(t3); t1 = t2 = t3 = null; }
-            function startTopUpFlow() { clearTopUp(); topUpPhase1.classList.remove('hidden'); topUpPhase1.classList.add('flex'); topUpPhase2.classList.add('hidden'); topUpPhase2.classList.remove('flex'); topUpModal.classList.remove('hidden'); topUpModal.classList.add('flex'); loadingSecondsLeft.textContent = '5'; loadingProgressBar.classList.remove('progress-bar-5s'); void loadingProgressBar.offsetWidth; loadingProgressBar.classList.add('progress-bar-5s'); let l = 5; t1 = setInterval(() => { l -= 1; if (l >= 0) loadingSecondsLeft.textContent = String(l); }, 1000); t2 = setTimeout(() => { topUpPhase1.classList.add('hidden'); topUpPhase2.classList.remove('hidden'); topUpPhase2.classList.add('flex'); let r = 4; redirectCountdownText.textContent = '4 saniye sonra siteye otomatik yönlendirileceksiniz...'; t3 = setInterval(() => { r -= 1; if (r > 0) redirectCountdownText.textContent = `${r} saniye sonra siteye otomatik yönlendirileceksiniz...`; else { clearInterval(t3); window.open(PAYMENT_URL, '_blank'); } }, 1000); }, 5000); }
-            function closeTopUpModal() { clearTopUp(); topUpModal.classList.add('hidden'); topUpModal.classList.remove('flex'); }
+            function startTopUpFlow() {
+                topUpPhase1.classList.remove('hidden'); topUpPhase1.classList.add('flex'); topUpPhase2.classList.add('hidden'); topUpPhase2.classList.remove('flex');
+                topUpModal.classList.remove('hidden'); topUpModal.classList.add('flex');
+                loadingSecondsLeft.textContent = '5'; loadingProgressBar.classList.remove('progress-bar-5s'); void loadingProgressBar.offsetWidth; loadingProgressBar.classList.add('progress-bar-5s');
+                let l = 5; const iv = setInterval(() => { l -= 1; if (l >= 0) loadingSecondsLeft.textContent = String(l); }, 1000);
+                setTimeout(() => {
+                    clearInterval(iv);
+                    topUpPhase1.classList.add('hidden'); topUpPhase2.classList.remove('hidden'); topUpPhase2.classList.add('flex');
+                    let r = 4; redirectCountdownText.textContent = '4 saniye sonra...';
+                    const rIv = setInterval(() => { r -= 1; if (r > 0) redirectCountdownText.textContent = `${r} saniye sonra...`; else { clearInterval(rIv); window.open(PAYMENT_URL, '_blank'); } }, 1000);
+                }, 5000);
+            }
             openTopUpBtn.addEventListener('click', startTopUpFlow);
             openTopUpFromVerifyBtn.addEventListener('click', () => { closeVerifyModal(); startTopUpFlow(); });
-            closeTopUpModalBtn.addEventListener('click', closeTopUpModal); topUpModal.addEventListener('click', (e) => { if (e.target === topUpModal) closeTopUpModal(); });
+            closeTopUpModalBtn.addEventListener('click', () => { topUpModal.classList.add('hidden'); topUpModal.classList.remove('flex'); });
 
             // Kar
             const canvas = document.getElementById('snowCanvas'), ctx = canvas.getContext('2d'); let flakes = [];
