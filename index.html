@@ -167,6 +167,7 @@
             <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-400">
                 <a href="#ana-sayfa" class="hover:text-white transition-colors">Ana Sayfa</a>
                 <a href="#kategoriler" class="hover:text-white transition-colors">Brawl Stars</a>
+                <a href="#kategoriler" data-jump-tab="roblox_hile" class="hover:text-white transition-colors">Roblox Hile</a>
                 <a href="#topluluk" class="hover:text-white transition-colors">Topluluk</a>
             </nav>
 
@@ -265,7 +266,7 @@
             </h1>
 
             <p class="mt-6 text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto font-light leading-relaxed">
-                Brawl Stars boost, kupa ve özel paketler, düzenli güncellemeler ve birebir topluluk desteği tek bir merkezde.
+                Brawl Stars boost, kupa ve özel paketler, Roblox hile çözümleri, düzenli güncellemeler ve birebir topluluk desteği tek bir merkezde.
             </p>
 
             <div class="mt-10 flex items-center justify-center">
@@ -281,7 +282,7 @@
         <section id="kategoriler" class="py-16 px-5 sm:px-8 max-w-7xl mx-auto">
             <div class="flex flex-col items-center text-center mb-12 gap-4">
                 <span class="text-accent font-semibold text-xs uppercase tracking-[0.2em]">Ürünlerimiz</span>
-                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">Brawl Stars</h2>
+                <h2 id="activeCategoryHeading" class="font-display font-bold text-3xl sm:text-4xl text-white">Brawl Stars</h2>
                 <p class="text-zinc-400 text-sm max-w-md mx-auto">
                     Paket seçip <strong>Öde</strong> butonuna bas; önce ödeme kontrol edilir, bakiye doğrulanırsa siparişin tamamlanır.
                 </p>
@@ -295,6 +296,9 @@
                     </button>
                     <button type="button" data-tab="hile" class="tab-btn px-4 sm:px-5 py-2.5 rounded-lg text-sm font-semibold border border-transparent text-zinc-400 hover:text-white transition-all duration-300 cursor-pointer">
                         Brawl Stars Hile
+                    </button>
+                    <button type="button" data-tab="roblox_hile" class="tab-btn px-4 sm:px-5 py-2.5 rounded-lg text-sm font-semibold border border-transparent text-zinc-400 hover:text-white transition-all duration-300 cursor-pointer">
+                        Roblox Hile
                     </button>
                 </div>
             </div>
@@ -407,7 +411,7 @@
                 </div>
             </div>
 
-            <!-- Hile Tab (240 TL) -->
+            <!-- Brawl Stars Hile Tab (240 TL) -->
             <div id="tabHile" class="hidden w-full max-w-5xl mx-auto grid-cols-1 md:grid-cols-2 gap-6 place-items-center">
                 <div class="glass-card rounded-2xl p-5 w-full max-w-md flex flex-col items-center text-center">
                     <div class="w-full aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-[#1b0b12] via-[#0b0b0f] to-[#1a0526] border border-white/10 flex flex-col items-center justify-center px-4">
@@ -456,6 +460,64 @@
                     </button>
                 </div>
             </div>
+
+            <!-- Roblox Hile Tab -->
+            <div id="tabRobloxHile" class="hidden w-full max-w-5xl mx-auto grid-cols-1 md:grid-cols-2 gap-6 place-items-center">
+                <div class="glass-card rounded-2xl p-5 w-full max-w-md flex flex-col items-center text-center">
+                    <div class="w-full aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-[#17091f] via-[#0b0b0f] to-[#260916] border border-white/10 flex flex-col items-center justify-center px-4">
+                        <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-fuchsia-400">FL Script &amp; Executor</span>
+                        <div class="mt-2 font-display font-extrabold text-2xl text-white tracking-tight">Roblox Hile</div>
+                        <p class="text-xs text-zinc-400 mt-1">Mobil &amp; iOS uyumlu • Güncel key paketleri</p>
+                    </div>
+                    <span class="mt-3 text-xs font-semibold text-zinc-400">Roblox hile vitrini</span>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 sm:p-7 w-full max-w-md flex flex-col justify-between gap-5 text-left">
+                    <div>
+                        <span class="text-fuchsia-400 font-semibold text-[11px] uppercase tracking-[0.2em]">Roblox Kategori</span>
+                        <h3 class="font-display font-bold text-2xl text-white mt-1">Roblox Hile</h3>
+                        <p class="text-xs text-zinc-400 mt-1.5">Bir paket seç ve Öde butonuna bas.</p>
+
+                        <div class="mt-5 space-y-3" data-group="roblox_hile">
+                            <button type="button" data-select-pkg="roblox_hile" data-pkg-name="FLEX HUB KEY" data-pkg-price="180 TL" data-pkg-amount="180" data-receipt-type="ROBLOX HILE" class="pkg-option w-full flex items-center justify-between rounded-xl bg-accent/15 border border-accent px-4 py-3.5 text-left transition-all cursor-pointer">
+                                <span class="font-display font-bold text-sm text-white">FLEX HUB KEY</span>
+                                <span class="font-display font-extrabold text-sm text-accent">180 TL</span>
+                            </button>
+                            <button type="button" data-select-pkg="roblox_hile" data-pkg-name="DELTA VIP" data-pkg-price="260 TL" data-pkg-amount="260" data-receipt-type="ROBLOX HILE" class="pkg-option w-full flex items-center justify-between rounded-xl bg-white/[0.04] border border-white/10 hover:border-white/25 px-4 py-3.5 text-left transition-all cursor-pointer">
+                                <span class="font-display font-bold text-sm text-white">DELTA VIP</span>
+                                <span class="font-display font-extrabold text-sm text-emerald-400">260 TL</span>
+                            </button>
+                            <button type="button" data-select-pkg="roblox_hile" data-pkg-name="LIFETIME PAKET" data-pkg-price="420 TL" data-pkg-amount="420" data-receipt-type="ROBLOX HILE" class="pkg-option w-full flex items-center justify-between rounded-xl bg-white/[0.04] border border-white/10 hover:border-white/25 px-4 py-3.5 text-left transition-all cursor-pointer">
+                                <span class="font-display font-bold text-sm text-white">LIFETIME PAKET</span>
+                                <span class="font-display font-extrabold text-sm text-fuchsia-400">420 TL</span>
+                            </button>
+                        </div>
+
+                        <div class="mt-4 rounded-xl bg-white/[0.03] border border-white/10 px-3.5 py-3 text-xs text-zinc-300 leading-relaxed flex flex-col gap-2">
+                            <p>Aldıktan sonra aldığınıza dair kanıt atmanız gerekir. Discord veya TikTok'tan ulaşabilirsiniz.</p>
+                            <div class="flex flex-wrap items-center gap-3 text-zinc-200 font-semibold">
+                                <a href="https://discord.gg/vS9d2MSTU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-accent hover:underline">
+                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                                    </svg>
+                                    <span>Discord</span>
+                                </a>
+                                <a href="https://www.tiktok.com/@imflexofficeal" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-white hover:underline">
+                                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none">
+                                        <path d="M16.6 5.82c.98 1.12 2.34 1.85 3.88 2.02v2.9c-1.48-.05-2.89-.49-4.1-1.24v5.72c0 3.23-2.62 5.85-5.85 5.85a5.85 5.85 0 0 1-5.85-5.85c0-3.23 2.62-5.85 5.85-5.85.3 0 .6.02.89.07v3.01a2.93 2.93 0 0 0-.89-.14 2.86 2.86 0 0 0-2.86 2.86 2.86 2.86 0 0 0 2.86 2.86 2.86 2.86 0 0 0 2.86-2.86V2.5h3.01c.04 1.24.47 2.4 1.2 3.32z" fill="#ff2a4d" transform="translate(0.7,0.5)"/>
+                                        <path d="M16.6 5.82c.98 1.12 2.34 1.85 3.88 2.02v2.9c-1.48-.05-2.89-.49-4.1-1.24v5.72c0 3.23-2.62 5.85-5.85 5.85a5.85 5.85 0 0 1-5.85-5.85c0-3.23 2.62-5.85 5.85-5.85.3 0 .6.02.89.07v3.01a2.93 2.93 0 0 0-.89-.14 2.86 2.86 0 0 0-2.86 2.86 2.86 2.86 0 0 0 2.86 2.86 2.86 2.86 0 0 0 2.86-2.86V2.5h3.01c.04 1.24.47 2.4 1.2 3.32z" fill="#FFFFFF"/>
+                                    </svg>
+                                    <span>TikTok: imflexofficeal</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" data-pay-group="roblox_hile" class="w-full py-3.5 rounded-xl bg-accent hover:bg-rose-600 text-white font-semibold text-sm text-center transition-all duration-300 cursor-pointer shadow-[0_0_20px_rgba(255,42,77,0.3)]">
+                        Öde
+                    </button>
+                </div>
+            </div>
         </section>
 
         <section id="topluluk" class="py-16 px-5 sm:px-8 max-w-7xl mx-auto">
@@ -496,6 +558,7 @@
             <div class="flex items-center gap-6">
                 <a href="#ana-sayfa" class="hover:text-white transition-colors">Ana Sayfa</a>
                 <a href="#kategoriler" class="hover:text-white transition-colors">Brawl Stars</a>
+                <a href="#kategoriler" data-jump-tab="roblox_hile" class="hover:text-white transition-colors">Roblox Hile</a>
                 <a href="#topluluk" class="hover:text-white transition-colors">Topluluk</a>
             </div>
         </div>
@@ -732,6 +795,7 @@
                 boost: { name: 'EFSANEVI', price: '200 TL', amount: 200, receiptType: 'RANKED BOOST' },
                 kupa: { name: '1000 KUPA', price: '250 TL', amount: 250, receiptType: 'KUPA BOOST' },
                 hile: { name: 'BRAWL STARS HILE', price: '240 TL', amount: 240, receiptType: 'BRAWL STARS HILE' },
+                roblox_hile: { name: 'FLEX HUB KEY', price: '180 TL', amount: 180, receiptType: 'ROBLOX HILE' },
             };
             let pendingPackage = null;
             let memoryBalance = 0;
@@ -769,17 +833,45 @@
                 });
             });
 
-            const tabButtons = document.querySelectorAll('.tab-btn'), tabBoost = document.getElementById('tabBoost'), tabKupa = document.getElementById('tabKupa'), tabHile = document.getElementById('tabHile');
-            tabButtons.forEach((btn) => {
-                btn.addEventListener('click', () => {
-                    const target = btn.getAttribute('data-tab');
-                    tabButtons.forEach((b) => { b.classList.remove('active', 'text-zinc-300'); b.classList.add('text-zinc-400'); });
-                    btn.classList.add('active'); btn.classList.remove('text-zinc-400');
-                    [tabBoost, tabKupa, tabHile].forEach((el) => { el.classList.add('hidden'); el.classList.remove('grid'); });
-                    if (target === 'kupa') { tabKupa.classList.remove('hidden'); tabKupa.classList.add('grid'); }
-                    else if (target === 'hile') { tabHile.classList.remove('hidden'); tabHile.classList.add('grid'); }
-                    else { tabBoost.classList.remove('hidden'); tabBoost.classList.add('grid'); }
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const activeCategoryHeading = document.getElementById('activeCategoryHeading');
+            const tabBoost = document.getElementById('tabBoost');
+            const tabKupa = document.getElementById('tabKupa');
+            const tabHile = document.getElementById('tabHile');
+            const tabRobloxHile = document.getElementById('tabRobloxHile');
+
+            function activateTab(target) {
+                tabButtons.forEach((b) => {
+                    const isMatch = b.getAttribute('data-tab') === target;
+                    b.classList.toggle('active', isMatch);
+                    b.classList.toggle('text-zinc-300', isMatch);
+                    b.classList.toggle('text-zinc-400', !isMatch);
                 });
+                [tabBoost, tabKupa, tabHile, tabRobloxHile].forEach((el) => {
+                    el.classList.add('hidden');
+                    el.classList.remove('grid');
+                });
+
+                if (target === 'kupa') {
+                    tabKupa.classList.remove('hidden'); tabKupa.classList.add('grid');
+                    activeCategoryHeading.textContent = 'Brawl Stars Kupa';
+                } else if (target === 'hile') {
+                    tabHile.classList.remove('hidden'); tabHile.classList.add('grid');
+                    activeCategoryHeading.textContent = 'Brawl Stars Hile';
+                } else if (target === 'roblox_hile') {
+                    tabRobloxHile.classList.remove('hidden'); tabRobloxHile.classList.add('grid');
+                    activeCategoryHeading.textContent = 'Roblox Hile';
+                } else {
+                    tabBoost.classList.remove('hidden'); tabBoost.classList.add('grid');
+                    activeCategoryHeading.textContent = 'Brawl Stars';
+                }
+            }
+
+            tabButtons.forEach((btn) => {
+                btn.addEventListener('click', () => activateTab(btn.getAttribute('data-tab')));
+            });
+            document.querySelectorAll('[data-jump-tab]').forEach((link) => {
+                link.addEventListener('click', () => activateTab(link.getAttribute('data-jump-tab')));
             });
 
             const notifModal = document.getElementById('notifModal'), openNotifBtn = document.getElementById('openNotifBtn'), closeNotifModalBtn = document.getElementById('closeNotifModal');
